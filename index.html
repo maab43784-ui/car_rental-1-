@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع تأجير السيارات - DriveEasy</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- الرأس (Header) -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-car"></i>
+                DriveEasy
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="cars.html">السيارات</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                    <li><a href="login.html">دخول</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي (Hero Section) -->
+    <section class="hero">
+        <div class="container">
+            <h1>استمتع برحلتك مع أفضل خدمة تأجير سيارات</h1>
+            <p>اختر من مئات السيارات الفاخرة والاقتصادية بأسعار تنافسية</p>
+            <a href="cars.html" class="btn">تصفح السيارات</a>
+        </div>
+    </section>
+
+    <!-- قسم Slider (WowSlider) -->
+    <section class="container spacing-top spacing-bottom">
+        <h2>أحدث السيارات المتاحة</h2>
+        
+        <div class="slider-container" id="slider-container">
+            <div class="slider">
+                <div class="slide active">
+                    <img src="images/slider1.jpg" alt="سيارة فاخرة 1">
+                    <div class="slide-caption">
+                        <h2>تجربة القيادة الفاخرة</h2>
+                        <p>استمتع برحلة مريحة وآمنة مع أحدث تقنيات السيارات</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/slider2.jpg" alt="سيارة فاخرة 2">
+                    <div class="slide-caption">
+                        <h2>خدمة عملاء متميزة</h2>
+                        <p>فريقنا جاهز لخدمتك 24/7 لضمان رضاك التام</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="images/slider3.jpg" alt="سيارة فاخرة 3">
+                    <div class="slide-caption">
+                        <h2>أسعار منافسة وعروض خاصة</h2>
+                        <p>احصل على أفضل العروض والخصومات على التأجير</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- أزرار التحكم -->
+            <button class="slider-arrow prev" aria-label="الشريحة السابقة">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <button class="slider-arrow next" aria-label="الشريحة التالية">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <!-- نقاط التنقل -->
+            <div class="slider-controls">
+                <span class="slider-dot active"></span>
+                <span class="slider-dot"></span>
+                <span class="slider-dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section class="container spacing-top spacing-bottom">
+        <h2>خدماتنا المميزة</h2>
+        
+        <div class="cars-grid">
+            <div class="car-card">
+                <div style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); height: 200px; display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-shield-alt" style="font-size: 3rem; color: #f39c12;"></i>
+                </div>
+                <div class="car-card-content">
+                    <h3>تأمين شامل</h3>
+                    <p>حماية كاملة لسيارتك مع تغطية شاملة ضد جميع المخاطر</p>
+                    <a href="#" class="btn btn-secondary" style="display: inline-block; width: auto;">تعرف أكثر</a>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); height: 200px; display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-map-marker-alt" style="font-size: 3rem; color: #f39c12;"></i>
+                </div>
+                <div class="car-card-content">
+                    <h3>توصيل مجاني</h3>
+                    <p>نوصل السيارة إلى موقعك المفضل بدون رسوم إضافية</p>
+                    <a href="#" class="btn btn-secondary" style="display: inline-block; width: auto;">تعرف أكثر</a>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); height: 200px; display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-credit-card" style="font-size: 3rem; color: #f39c12;"></i>
+                </div>
+                <div class="car-card-content">
+                    <h3>دفع آمن</h3>
+                    <p>طرق دفع آمنة ومتعددة مع ضمان حماية بيانات العملاء</p>
+                    <a href="#" class="btn btn-secondary" style="display: inline-block; width: auto;">تعرف أكثر</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإحصائيات -->
+    <section style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); color: white; padding: 3rem 0;">
+        <div class="container">
+            <h2 style="color: white;">إحصائياتنا</h2>
+            
+            <div class="cars-grid">
+                <div class="car-card" style="background: transparent; border: none; box-shadow: none; text-align: center;">
+                    <div style="font-size: 3rem; color: #f39c12; margin-bottom: 1rem;">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 style="color: white;">500+</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8);">سيارة متاحة</p>
+                </div>
+
+                <div class="car-card" style="background: transparent; border: none; box-shadow: none; text-align: center;">
+                    <div style="font-size: 3rem; color: #f39c12; margin-bottom: 1rem;">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 style="color: white;">10,000+</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8);">عميل راضي</p>
+                </div>
+
+                <div class="car-card" style="background: transparent; border: none; box-shadow: none; text-align: center;">
+                    <div style="font-size: 3rem; color: #f39c12; margin-bottom: 1rem;">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 style="color: white;">50+</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8);">فرع حول العالم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأسعار -->
+    <section class="container spacing-top spacing-bottom">
+        <h2>خطط التأجير</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>نوع السيارة</th>
+                    <th>السعر اليومي</th>
+                    <th>السعر الأسبوعي</th>
+                    <th>السعر الشهري</th>
+                    <th>الإجراء</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>سيارة اقتصادية</td>
+                    <td>50 ريال</td>
+                    <td>300 ريال</td>
+                    <td>1,200 ريال</td>
+                    <td><a href="cars.html" class="btn" style="padding: 0.5rem 1rem; font-size: 0.9rem;">استأجر الآن</a></td>
+                </tr>
+                <tr>
+                    <td>سيارة عائلية</td>
+                    <td>80 ريال</td>
+                    <td>480 ريال</td>
+                    <td>1,920 ريال</td>
+                    <td><a href="cars.html" class="btn" style="padding: 0.5rem 1rem; font-size: 0.9rem;">استأجر الآن</a></td>
+                </tr>
+                <tr>
+                    <td>سيارة فاخرة</td>
+                    <td>150 ريال</td>
+                    <td>900 ريال</td>
+                    <td>3,600 ريال</td>
+                    <td><a href="cars.html" class="btn" style="padding: 0.5rem 1rem; font-size: 0.9rem;">استأجر الآن</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- الفوتر (Footer) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-car"></i> DriveEasy</h4>
+                    <p>شركة رائدة في تأجير السيارات بأفضل الأسعار والخدمات</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>الروابط السريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="cars.html">السيارات</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>معلومات التواصل</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +966 50 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@driveeasy.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>تابعنا</h4>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 DriveEasy. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
